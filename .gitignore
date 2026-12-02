@@ -4,3 +4,6 @@
 # Local notes, not part of the repo
 .impeccable/
 TOKENS.md
+
+# Local AI tool files
+.claude/

@@ -9,7 +9,8 @@ I lead safety on railway worksites in Sweden, and before that I spent almost fou
 - **A train ticket** from Malmö C to Vietnam as the opening, with a live track display behind it. The trains follow real signalling rules: no two trains share a block, and signals turn red behind a train until it has moved on.
 - **Where I’ve worked**, as a route line with the current job as the green stop.
 - **Things I’ve built**, each with its own case study: Rail Pulse, TokenWise AI, VoiceReader and my track work automation.
-- **My CV** in three versions, in light and dark, matching the site’s theme.
+- **The route from Malmö to Hanoi** on a globe, and a split-flap board.
+- **My CV** in a standard and an IT & AI version, in light and dark, matching the site’s theme.
 
 ## How it’s built
 
@@ -26,6 +27,7 @@ Plain HTML, CSS and JavaScript, with no framework and no build step. I decided t
 - `index.html` – home page; `projects/` – one case study per project; `privacy.html` – privacy notice
 - `styles.css` – colours and fonts at the top, then the layout
 - `site.js` – theme toggle, scroll fade-ins, departure board, track display, clocks
+- `board.js`, `globe/` – the split-flap board and the route globe
 - `cv/` – the CVs; `cv/source/` builds them (`node cv/source/build_cvs.mjs`)
 - `brand/` – logo files and brand sheet; `node brand/build_brand.mjs` rebuilds the logos
 - `fonts/` – IBM Plex (SIL Open Font License)
